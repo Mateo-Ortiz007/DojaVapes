@@ -11,8 +11,8 @@ body {
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 25px;
 
-  justify-items: start; /* <--- ELEMENTOS PEGADOS A LA IZQUIERDA */
-  justify-content: start; /* <--- LA GRILLA COMPLETA PEGADA A LA IZQUIERDA */
+  justify-items: start; /
+  justify-content: start; 
 
   height: 80vh;
   margin-top: 80px;
@@ -23,18 +23,18 @@ body {
   margin-right: 200px;
 }
 
-/* ---------- BOTÓN ---------- */
+
 .btn-modal {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 
-  height: 400px; /* +20% de alto */
-  width: 300px; /* RESPONSIVE para grid */
+  height: 400px; 
+  width: 300px; 
 
   background: #fff;
-  border: 2px solid #ffffff; /* borde celeste claro */
+  border: 2px solid #ffffff; 
   border-radius: 12px;
 
   cursor: pointer;
@@ -45,26 +45,26 @@ body {
   color: #000000;
   transition: transform 0.3s ease, background 0.3s ease;
 
-  /* Hacerlo 20% más grande sin romper la grilla */
+ 
   transform: scale(1.15);
 }
 
 h2 {
-  text-align: left; /* h2 a la izquierda */
+  text-align: left; 
   width: 100%;
   margin: 0;
 }
 
 h4 {
-  text-align: right; /* h4 a la derecha */
+  text-align: right; 
   width: 100%;
   margin: 0;
 }
 
 .btn-comprar-fixed {
   position: fixed;
-  bottom: 20px; /* separación del borde inferior */
-  left: 20px; /* separación del borde izquierdo */
+  bottom: 20px; 
+  left: 20px; 
   padding: 12px 25px;
   background: #f2f2f2;
   border: 1px solid #ccc;
@@ -83,7 +83,7 @@ h4 {
   transform: scale(1.18);
 }
 
-/* ---------- IMAGEN BOTÓN ---------- */
+
 .btn-img {
   width: 200px;
   height: 200px;
@@ -92,10 +92,10 @@ h4 {
 }
 
 .vape-img {
-  width: 450px; /* 50% más grande que 300px */
-  height: auto; /* mantiene proporción */
+  width: 450px; 
+  height: auto; 
   object-fit: contain;
-  margin-bottom: 20px; /* deja espacio para botón */
+  margin-bottom: 20px; 
 }
 
 /* ---------- MODAL ---------- */
@@ -113,7 +113,7 @@ h4 {
 
 .modal-content {
   background: #fff;
-  padding: 40px; /* antes 155px → demasiado grande */
+  padding: 40px; 
   border-radius: 12px;
   width: 90%;
   max-width: 500px;
@@ -132,9 +132,9 @@ h4 {
   }
 }
 
-/* ---------- BOTÓN CERRAR ---------- */
+
 .close-btn {
-  margin-top: 20px; /* ya no 500px, eso rompía el layout */
+  margin-top: 20px; 
   padding: 10px 25px;
   border-radius: 8px;
   border: 1px solid #ccc;
@@ -151,7 +151,7 @@ h4 {
   color: #f2f2f2;
 }
 
-/* ---------- RESPONSIVE ---------- */
+
 @media (max-width: 900px) {
   .main-conten-modal {
     width: 100%;
@@ -162,7 +162,7 @@ h4 {
 
 @media (max-width: 600px) {
   .btn-modal {
-    transform: scale(1); /* para que no se desborde en móviles */
+    transform: scale(1); 
     height: 220px;
   }
 
@@ -186,7 +186,7 @@ h4 {
   cursor: pointer;
 }
 
-/* ---------- MODAL ---------- */
+
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -197,10 +197,7 @@ h4 {
   z-index: 999;
 }
 
-/* ⚠ Eliminado .modal-content (modal viejo)
-   Para que NO interfiera en el nuevo modal */
 
-/* ---------- MODAL NUEVO ---------- */
 
 .modal-producto {
   background: #fff;
@@ -228,7 +225,7 @@ h4 {
   flex-direction: column;
   gap: 15px;
   text-align: left;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; 
   font-size: 20px;
   color: #000000;
 
@@ -242,11 +239,10 @@ h4 {
   font-size: 28px;
   color: #000000;
   margin: 0;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; /
   font-size: 20px;
   color: #000000;
 
-  /* EFECTO RELIEVE */
   text-shadow: 1px 1px 0 #ffffff, /* borde claro arriba */ 2px 2px 0 #c8c8c8,
     /* relieve suave */ 3px 3px 0 #9f9f9f,
     /* sombra media */ 10px 5px 5px rgba(0, 0, 0, 0.4);
@@ -257,21 +253,19 @@ h4 {
   color: #000000;
   font-weight: 700;
   margin: 0;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; 
   font-size: 20px;
   color: #000000;
 
-  /* EFECTO RELIEVE */
 }
 
 .modal-envio {
   margin-top: -10px;
   color: #333;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; 
   font-size: 20px;
   color: #000000;
 
-  /* EFECTO RELIEVE */
   text-shadow: 1px 1px 0 #ffffff, /* borde claro arriba */ 2px 2px 0 #c8c8c8,
     /* relieve suave */ 3px 3px 0 #9f9f9f,
     /* sombra media */ 4px 4px 2px rgba(0, 0, 0, 0.4);
@@ -282,7 +276,7 @@ h4 {
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 6px;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; 
   font-size: 20px;
   color: #000000;
 }
@@ -291,14 +285,14 @@ h4 {
   display: flex;
   align-items: center;
   gap: 15px;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; 
   font-size: 20px;
   color: #000000;
 
-  /* EFECTO RELIEVE */
+
   text-shadow: 1px 1px 0 #ffffff, /* borde claro arriba */ 2px 2px 0 #c8c8c8,
-    /* relieve suave */ 3px 3px 0 #9f9f9f,
-    /* sombra media */ 4px 4px 2px rgba(0, 0, 0, 0.4);
+     3px 3px 0 #9f9f9f,
+     4px 4px 2px rgba(0, 0, 0, 0.4);
 }
 
 .modal-cantidad-box button {
@@ -316,11 +310,10 @@ h4 {
   border: none;
   font-size: 16px;
   cursor: pointer;
-  font-family: "Trade Winds", cursive; /* puedes cambiar a UnifrakturCook si quieres más gánster */
+  font-family: "Trade Winds", cursive; 
   font-size: 20px;
   color: #000000;
 
-  /* EFECTO RELIEVE */
 }
 
 .modal-btn-comprar {
@@ -341,22 +334,21 @@ h4 {
   cursor: pointer;
 }
 
-/* Responsive exclusivo del modal */
+
 @media (max-width: 768px) {
   .modal-producto {
     grid-template-columns: 1fr;
     text-align: center;
 
-    /* ✨ aumenta la altura total del modal */
+
     min-height: 80vh;
-    padding-bottom: 30px; /* deja espacio para los botones */
+    padding-bottom: 30px; 
   }
 
   .modal-producto-img img {
     width: 80%;
     margin: 0 auto;
 
-    /* ✨ evita que la imagen ocupe demasiado alto */
     max-height: 40vh;
     object-fit: contain;
   }
@@ -386,7 +378,7 @@ h4 {
   color: #30cc46;
 }
 
-/* Contenedor del logo en la esquina superior izquierda */
+
 .header-logo {
   position: fixed;
   top: 15px;
@@ -397,13 +389,13 @@ h4 {
   align-items: center;
 }
 
-/* Imagen del logo */
+
 .header-logo img {
-  height: 60px; /* tamaño del logo */
+  height: 60px; 
   width: auto;
   cursor: pointer;
   border-radius: 15px;
 
-  filter: drop-shadow(0px 2px 3px rgba(0, 0, 0, 0.3)); /* sombreado bonito */
+  filter: drop-shadow(0px 2px 3px rgba(0, 0, 0, 0.3)); 
   transition: transform 0.2s ease;
 }
